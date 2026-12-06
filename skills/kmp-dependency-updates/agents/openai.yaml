@@ -1,0 +1,4 @@
+interface:
+  display_name: "KMP Dependency Updates"
+  short_description: "Review and update Kotlin Multiplatform dependencies"
+  default_prompt: "Use $kmp-dependency-updates to apply compatible stable library updates and report verification by target."
