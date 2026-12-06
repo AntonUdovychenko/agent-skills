@@ -8,7 +8,13 @@ Reusable workflows for coding agents that support the [Agent Skills format](http
 
 ## Use across projects in Codex
 
-From this repository's root, link the skill into your user-level skills directory on macOS or Linux.
+Clone the repository and link the skill into your user-level skills directory on macOS or Linux.
+Run only the link commands if you already have a checkout.
+
+```sh
+git clone https://github.com/AntonUdovychenko/agent-skills.git
+cd agent-skills
+```
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
@@ -20,3 +26,7 @@ Keep the checkout at that location. Updating the checkout updates the linked ski
 Try `Use $kmp-dependency-updates to audit outdated libraries without editing files.`
 
 For another agent, follow its installation instructions using the whole skill folder. Keep repository-specific build commands and policies in the projects that use the skill.
+
+## License
+
+[MIT](LICENSE)
